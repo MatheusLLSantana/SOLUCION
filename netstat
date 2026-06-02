@@ -1,0 +1,142 @@
+
+Conexões ativas
+
+  Proto  Endereço local         Endereço externo       Estado           PID
+  TCP    0.0.0.0:135            DESKTOP-SP34PLT:0      LISTENING       920
+  RpcEptMapper
+ [svchost.exe]
+  TCP    0.0.0.0:445            DESKTOP-SP34PLT:0      LISTENING       4
+ Não é possível obter informações de propriedade
+  TCP    0.0.0.0:3389           DESKTOP-SP34PLT:0      LISTENING       748
+  TermService
+ [svchost.exe]
+  TCP    0.0.0.0:5357           DESKTOP-SP34PLT:0      LISTENING       4
+ Não é possível obter informações de propriedade
+  TCP    0.0.0.0:22350          DESKTOP-SP34PLT:0      LISTENING       2828
+ [CodeMeter.exe]
+  TCP    0.0.0.0:49664          DESKTOP-SP34PLT:0      LISTENING       696
+ [lsass.exe]
+  TCP    0.0.0.0:49665          DESKTOP-SP34PLT:0      LISTENING       556
+ Não é possível obter informações de propriedade
+  TCP    0.0.0.0:49666          DESKTOP-SP34PLT:0      LISTENING       400
+  EventLog
+ [svchost.exe]
+  TCP    0.0.0.0:49667          DESKTOP-SP34PLT:0      LISTENING       844
+  Schedule
+ [svchost.exe]
+  TCP    0.0.0.0:49668          DESKTOP-SP34PLT:0      LISTENING       688
+ Não é possível obter informações de propriedade
+  TCP    192.168.208.135:139    DESKTOP-SP34PLT:0      LISTENING       4
+ Não é possível obter informações de propriedade
+  TCP    192.168.208.135:53616  172.172.255.217:https  ESTABLISHED     844
+ [svchost.exe]
+  TCP    192.168.208.135:53655  192.168.208.128:4242   SYN_SENT        5472
+ [fiap.exe]
+  TCP    [::]:135               DESKTOP-SP34PLT:0      LISTENING       920
+  RpcEptMapper
+ [svchost.exe]
+  TCP    [::]:445               DESKTOP-SP34PLT:0      LISTENING       4
+ Não é possível obter informações de propriedade
+  TCP    [::]:3389              DESKTOP-SP34PLT:0      LISTENING       748
+  TermService
+ [svchost.exe]
+  TCP    [::]:5357              DESKTOP-SP34PLT:0      LISTENING       4
+ Não é possível obter informações de propriedade
+  TCP    [::]:22350             DESKTOP-SP34PLT:0      LISTENING       2828
+ [CodeMeter.exe]
+  TCP    [::]:49664             DESKTOP-SP34PLT:0      LISTENING       696
+ [lsass.exe]
+  TCP    [::]:49665             DESKTOP-SP34PLT:0      LISTENING       556
+ Não é possível obter informações de propriedade
+  TCP    [::]:49666             DESKTOP-SP34PLT:0      LISTENING       400
+  EventLog
+ [svchost.exe]
+  TCP    [::]:49667             DESKTOP-SP34PLT:0      LISTENING       844
+  Schedule
+ [svchost.exe]
+  TCP    [::]:49668             DESKTOP-SP34PLT:0      LISTENING       688
+ Não é possível obter informações de propriedade
+  UDP    0.0.0.0:123            *:*                                    456
+  W32Time
+ [svchost.exe]
+  UDP    0.0.0.0:3389           *:*                                    748
+  TermService
+ [svchost.exe]
+  UDP    0.0.0.0:3702           *:*                                    2932
+ [dashost.exe]
+  UDP    0.0.0.0:3702           *:*                                    2544
+  FDResPub
+ [svchost.exe]
+  UDP    0.0.0.0:3702           *:*                                    2544
+  FDResPub
+ [svchost.exe]
+  UDP    0.0.0.0:3702           *:*                                    2932
+ [dashost.exe]
+  UDP    0.0.0.0:5353           *:*                                    1608
+  Dnscache
+ [svchost.exe]
+  UDP    0.0.0.0:5355           *:*                                    1608
+  Dnscache
+ [svchost.exe]
+  UDP    0.0.0.0:22350          *:*                                    2828
+ [CodeMeter.exe]
+  UDP    0.0.0.0:59644          *:*                                    2932
+ [dashost.exe]
+  UDP    0.0.0.0:63129          *:*                                    2544
+  FDResPub
+ [svchost.exe]
+  UDP    127.0.0.1:1900         *:*                                    2544
+  SSDPSRV
+ [svchost.exe]
+  UDP    127.0.0.1:59643        *:*                                    2544
+  SSDPSRV
+ [svchost.exe]
+  UDP    192.168.208.135:137    *:*                                    4
+ Não é possível obter informações de propriedade
+  UDP    192.168.208.135:138    *:*                                    4
+ Não é possível obter informações de propriedade
+  UDP    192.168.208.135:1900   *:*                                    2544
+  SSDPSRV
+ [svchost.exe]
+  UDP    192.168.208.135:59642  *:*                                    2544
+  SSDPSRV
+ [svchost.exe]
+  UDP    [::]:123               *:*                                    456
+  W32Time
+ [svchost.exe]
+  UDP    [::]:3389              *:*                                    748
+  TermService
+ [svchost.exe]
+  UDP    [::]:3702              *:*                                    2932
+ [dashost.exe]
+  UDP    [::]:3702              *:*                                    2932
+ [dashost.exe]
+  UDP    [::]:3702              *:*                                    2544
+  FDResPub
+ [svchost.exe]
+  UDP    [::]:3702              *:*                                    2544
+  FDResPub
+ [svchost.exe]
+  UDP    [::]:5353              *:*                                    1608
+  Dnscache
+ [svchost.exe]
+  UDP    [::]:5355              *:*                                    1608
+  Dnscache
+ [svchost.exe]
+  UDP    [::]:59645             *:*                                    2932
+ [dashost.exe]
+  UDP    [::]:63130             *:*                                    2544
+  FDResPub
+ [svchost.exe]
+  UDP    [::1]:1900             *:*                                    2544
+  SSDPSRV
+ [svchost.exe]
+  UDP    [::1]:59641            *:*                                    2544
+  SSDPSRV
+ [svchost.exe]
+  UDP    [fe80::3d07:47bb:57ea:8b2c%15]:1900  *:*                                    2544
+  SSDPSRV
+ [svchost.exe]
+  UDP    [fe80::3d07:47bb:57ea:8b2c%15]:59640  *:*                                    2544
+  SSDPSRV
+ [svchost.exe]
